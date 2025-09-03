@@ -1,0 +1,74 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio cache/options
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ipch
+
+# Rider / ReSharper
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Logs, database, and generated files
+*.log
+*.tlog
+*.pdb
+*.cache
+*.tmp
+*.bak
+*.opendb
+
+# NuGet
+packages/
+*.nupkg
+# Uncomment if using package restore
+# !packages/build/
+# !packages/repositories.config
+
+# Test results
+[Tt]est[Rr]esults/
+*.trx
+*.coverage*
+*.cov
+*.gcov
+
+# Publish and deploy
+app.publish/
+.publish/
+*.publishsettings
+
+# Local configuration files
+*.local.config
+*.local.json
+*.config.user
+*.secret*
+*.env
+
+# SQL Server files (never commit local DBs/backups)
+*.mdf
+*.ldf
+*.ndf
+*.dbmdl
+*.bak
+
+# Images and reports (optional – if generated at runtime)
+/Reports/
+/Screenshots/
+
+# OS generated files
+.DS_Store
+Thumbs.db
